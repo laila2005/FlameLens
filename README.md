@@ -18,6 +18,8 @@ NASA Space Apps Challenge 2026 · *Flame in Freefall: SI-Powered Fire Safety Ins
 
 ---
 
+<p align="center"><img src="docs/screenshots/dashboard.png" alt="FlameLens habitat design dashboard" width="100%"></p>
+
 ## At a glance
 
 | | |
